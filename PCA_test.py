@@ -2,7 +2,6 @@ from starter_tusk import load_data, sample_numbers
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
-# TODO: IMPLEMENT SCIKIT PCA INSTEAD OF FUNCTION BELOW
 
 def flatten(xss):
     '''
@@ -20,9 +19,8 @@ def pca_projection(data, components):
     :return: NumPy array of shape (N samples, D components) - the projected data (same sample order)
     '''
     ############################# TODO: change method to handle NaN's?
-    data = np.nan_to_num(data) ## makes sure we don't get NaN errors
-
-    X = data - np.mean(data, axis = 0)
+    pca = PCA(n_components= 1)
+    X = data - np.nanmean(data, axis = 0)
     cov = np.cov(X, rowvar = False)
     eigvals, eigvecs, = np.linalg.eigh(cov)
 
@@ -34,6 +32,8 @@ def pca_projection(data, components):
 
     return X @ W
 
+
+# TODO: compare dentine / cementum, compare populations in dentine
 def PCA_projection_plot(parameter_of_interest):
     # TODO: IMPLEMENT THIS
 
