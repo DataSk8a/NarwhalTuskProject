@@ -1,5 +1,5 @@
 Explanations of variables:
-\\ \\
+
 cementum_mask: 1 is cementum side, 
 dentin_mask: 0 is dentine side.
 002_peak_pos: position of a given peak in the diffraction data - IGNORE
