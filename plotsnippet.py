@@ -22,6 +22,6 @@ Zn_K = dataset_dict[idx]['Zn_K']
 
 ## plot snippet with inferno, use "bone" for black/white
 fig, ax = plt.subplots()
-im = ax.matshow(Ca_K, cmap = "inferno")
+im = ax.matshow(Sr_K, cmap = "inferno")
 fig.colorbar(im)
 plt.show()
