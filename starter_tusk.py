@@ -17,3 +17,5 @@ def load_data():
                 for key in f:
                     dataset_dict[sample_number][key] = f[key][()]
     return dataset_dict
+
+load_data()
