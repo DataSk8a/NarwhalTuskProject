@@ -22,8 +22,8 @@ def PCA_projection_plot(parameter_of_interest):
 
     proj_Zn_K = [pca.transform(data_dict[i][parameter_of_interest], 1) for i in sample_numbers]
 
-    # y = flatten(proj_Zn_K)  # turns data into 1D list
-    # x = np.arange(len(y))  # evenly distributed x-vals of required length
+    y = flatten(proj_Zn_K)  # turns data into 1D list
+    x = np.arange(len(y))  # evenly distributed x-vals of required length
 
     plt.plot(x, y)
     plt.show()
