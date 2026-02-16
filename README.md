@@ -26,4 +26,4 @@ volume_Å^3: volume of unit cell, derived from a_Å and c_Å and not independent
 Zn_K: quantification of Zn content - USE
 
 
-PCA: First analysis dentin_mask, cementum_mask, Zn_k, Sr_K
+PCA First analysis: dentin_mask, cementum_mask, Zn_k, Sr_K
