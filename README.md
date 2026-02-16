@@ -24,3 +24,6 @@ Sr_K: quantification of Sr content - USE
 texture: measure of how far crystals are from being randomly oriented. For random orientation texture is 1 and for perfect alignment on one direction it is infinite - USE
 volume_Å^3: volume of unit cell, derived from a_Å and c_Å and not independent information - ignore at first
 Zn_K: quantification of Zn content - USE
+
+
+PCA: First analysis dentin_mask, cementum_mask, Zn_k, Sr_K
