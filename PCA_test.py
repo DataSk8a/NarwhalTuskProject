@@ -55,8 +55,9 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2):
 #                     Ca_K, scale, Sr_K, texture, (volume_Å^3), Zn_K
 
 # PCA_projection_plot(parameter_of_interest_1 = "Zn_K", parameter_of_interest_2="Sr_K")
+sample_names = ['a_Å', 'ACS_parallel_c_nm', 'ACS_perpendicular_c_nm', 'c_Å', 'Ca_K', 'scale', 'Sr_K', 'texture', 'Zn_K']
 data_dict = load_data()
-X = np.array([(data_dict[i]['Sr_K']) for i in sample_numbers])
-pca_projection(X, 2)
+X = np.array([(data_dict[idx]['Zn_K']) for idx in sample_numbers])
+pca_projection(X, 3)
 
 # TODO: compare dentine / cementum, compare populations in dentine
