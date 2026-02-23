@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="small changes">
-      <change afterPath="$PROJECT_DIR$/StructureAnalysis.py" afterDir="false" />
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added new experiment file and incomplete idea outline">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/StructureAnalysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/StructureAnalysis.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotsnippet.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotsnippet.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,6 +65,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.PCA_test.executor": "Run",
     "Python.ScZkCorrelation.executor": "Run",
+    "Python.StructureAnalysis.executor": "Run",
     "Python.plotsnippet.executor": "Run",
     "Python.starter_tusk.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -178,7 +180,15 @@
       <option name="project" value="LOCAL" />
       <updated>1771855521426</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="added new experiment file and incomplete idea outline">
+      <option name="closed" value="true" />
+      <created>1771857018697</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1771857018697</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -200,6 +210,7 @@
     <MESSAGE value="trying to make nans work:(" />
     <MESSAGE value="trying to make nans work" />
     <MESSAGE value="small changes" />
-    <option name="LAST_COMMIT_MESSAGE" value="small changes" />
+    <MESSAGE value="added new experiment file and incomplete idea outline" />
+    <option name="LAST_COMMIT_MESSAGE" value="added new experiment file and incomplete idea outline" />
   </component>
 </project>
