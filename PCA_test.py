@@ -12,28 +12,22 @@ def flatten(xss):
     '''
     return np.array([x[0] for xs in xss for x in xs])
 
-def pca_projection(X, components):
+def centered_data_nan_to_zero(parameter_of_interest):
+    '''
+
+    :param parameter_of_interest: a string from README values
+    :return: the centered data set as a matrix
+    '''
+
     # Compute mean ignoring NaNs
     col_mean = np.nanmean(X, axis=0)
 
-    # Center only valid values
+    # Center values (NaN's remain NaN)
     X_centered = X - col_mean
 
-    # Replace NaN with 0 (now means no contribution)
-    X_centered = np.nan_to_num(X_centered, nan=0.0)
+    # Replace NaN with 0 (now 0 means no contribution)
+    return np.nan_to_num(X_centered, nan=0.0)
 
-    pca = PCA(n_components=components)
-    X_pca = pca.fit_transform(X_centered)
-
-    plt.figure(figsize=(8, 6))
-    plt.scatter(X_pca[:, 0], X_pca[:, 1], alpha=0.7)
-    plt.xlabel("PC1")
-    plt.ylabel("PC2")
-    plt.title("PCA after NaN-aware Mean Centering")
-    plt.axhline(0, color='grey', linewidth=0.8)
-    plt.axvline(0, color='grey', linewidth=0.8)
-    plt.grid(True)
-    plt.show()
 
 def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2):
     # TODO: IMPLEMENT THIS
