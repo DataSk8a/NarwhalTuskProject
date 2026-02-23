@@ -2,50 +2,82 @@ from starter_tusk import load_data, sample_numbers
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
 
-def flatten(xss):
-    ### do we need this??
-    '''
-    Turns a list of lists into a NumPy array with one row
-    :param xss: a list of lists
-    :return: a NumPy array with one row
-    '''
-    return np.array([x[0] for xs in xss for x in xs])
+data_dict = load_data()
 
-def centered_data_nan_to_zero(index, parameter_of_interest):
-    '''
-    :param parameter_of_interest: a string from README values
-    :param index: the section to look at
-    :return: the centered data set as a matrix
+def NaNs_to_mean(index, parameter_of_interest):
     '''
 
-    data_dict = load_data()
+    :param index: index of the sample
+    :param parameter_of_interest: the parameter of interest as a string
+    :return: the data set where nans are substituted by the mean
+    '''
     X = np.array(data_dict[index][parameter_of_interest])
-    # Compute mean ignoring NaNs
+
+    # Replace NaNs with means
     col_mean = np.nanmean(X, axis=0)
 
-    # Center values (NaN's remain NaN)
-    X_centered = X - col_mean
+    idxs = np.where(np.isnan(X))
+    X[idxs] = np.take(col_mean, idxs[1])
 
-    # Replace NaN with 0 (now 0 means no contribution)
-    return np.nan_to_num(X_centered, nan=0.0)
-
-
-def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2):
-    # TODO: IMPLEMENT THIS
-    pass
+    return X
 
 
-# choose from README: a_Å, ACS_parallel_c_nm, ACS_perpendicular_c_nm, c_Å,
-#                     Ca_K, scale, Sr_K, texture, (volume_Å^3), Zn_K, dentin_mask, cementum_mask
+def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_list):
+    '''
+    :param parameter_of_interest_1: string containing param1
+    :param parameter_of_interest_2: string containing param2
+    :param idx_list: the indexes of the samples to plot
+    :return: prints a PCA_projection plot and prints explained variance ratio
+    '''
+    n_samples = len(idx_list)
 
-##  scrontium and zinc should be careful with substituting with zero
+    # setting up the plot
+    ncols = min(3, n_samples)
+    nrows = int(np.ceil(n_samples / ncols))
+
+    fig, axes = plt.subplots(nrows, ncols, figsize=(5 * ncols, 4 * nrows))
+    axes = np.array(axes).reshape(-1)  # flatten in case of single row/column
+
+    for i, idx in enumerate(idx_list):
+        X1 = NaNs_to_mean(idx, parameter_of_interest_1)
+        X2 = NaNs_to_mean(idx, parameter_of_interest_2)
+
+        flat1 = X1.flatten()
+        flat2 = X2.flatten()
+
+        X = np.column_stack((flat1, flat2))
+
+        scaler = StandardScaler()
+        X_scaled = scaler.fit_transform(X)
+
+        pca = PCA(n_components=2)
+        X_pca = pca.fit_transform(X_scaled)
+
+        axes[i].scatter(X_pca[:, 0], X_pca[:, 1], s=1, alpha=0.15)
+        axes[i].set_title(
+            f"Sample {idx}: {parameter_of_interest_1} and {parameter_of_interest_2}\nExplainedVarianceRatio: "
+            f"{pca.explained_variance_ratio_[0]:.2f}, {pca.explained_variance_ratio_[1]:.2f}")
+        axes[i].set_xlabel("PC1")
+        axes[i].set_ylabel("PC2")
+
+    # hide unused plots
+    for j in range(len(idx_list), len(axes)):
+        axes[j].axis('off')
+
+    plt.tight_layout()
+    plt.show()
 
 
-dat = centered_data_nan_to_zero(1, parameter_of_interest='Ca_K')
-fig, ax = plt.subplots()
 
-im = ax.matshow(dat, cmap = "nipy_spectral", vmin=0, vmax=1000)
-fig.colorbar(im)
-plt.show()
+# choose from README:
+# a_Å, ACS_parallel_c_nm, ACS_perpendicular_c_nm, c_Å, Ca_K,
+# scale, Sr_K, texture, (volume_Å^3), Zn_K, dentin_mask, cementum_mask
+
+# choose from index:
+# 1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18
+
+PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
+
 # TODO: compare dentine / cementum, compare populations in dentine
