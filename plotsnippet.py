@@ -9,7 +9,7 @@ dataset_dict = load_data()
 ### idx selects sample number
 sample_numbers = [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18]
 sliced_data = [[1, ],[4, 124, 1185]]
-idx = 4
+idx = 13
 
 if idx == 4:
     h = 1185
@@ -33,6 +33,6 @@ Zn_K = dataset_dict[idx]['Zn_K']
 fig, ax = plt.subplots()
 data = dataset_dict[idx]['Zn_K']
 
-im = ax.matshow(Zn_K, cmap = "nipy_spectral")
+im = ax.matshow(scale, cmap = "bone")
 fig.colorbar(im)
 plt.show()

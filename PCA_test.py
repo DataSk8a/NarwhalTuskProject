@@ -12,13 +12,15 @@ def flatten(xss):
     '''
     return np.array([x[0] for xs in xss for x in xs])
 
-def centered_data_nan_to_zero(parameter_of_interest):
+def centered_data_nan_to_zero(index, parameter_of_interest):
     '''
-
     :param parameter_of_interest: a string from README values
+    :param index: the section to look at
     :return: the centered data set as a matrix
     '''
 
+    data_dict = load_data()
+    X = np.array(data_dict[index][parameter_of_interest])
     # Compute mean ignoring NaNs
     col_mean = np.nanmean(X, axis=0)
 
@@ -31,27 +33,19 @@ def centered_data_nan_to_zero(parameter_of_interest):
 
 def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2):
     # TODO: IMPLEMENT THIS
-
-    data_dict = load_data()
-
-    pca = PCA(n_components=1)
-
-    X = flatten([(data_dict[i][parameter_of_interest_1]) for i in sample_numbers])
-    Y = flatten([(data_dict[i][parameter_of_interest_2]) for i in sample_numbers])
-    proj_X_Y = pca.fit(X,Y)
-    explained_variance = pca.explained_variance_
-    cumulative_variance = np.cumsum(explained_variance)
-    plt.plot(cumulative_variance)
-    plt.show()
+    pass
 
 
 # choose from README: a_Å, ACS_parallel_c_nm, ACS_perpendicular_c_nm, c_Å,
-#                     Ca_K, scale, Sr_K, texture, (volume_Å^3), Zn_K
+#                     Ca_K, scale, Sr_K, texture, (volume_Å^3), Zn_K, dentin_mask, cementum_mask
 
-# PCA_projection_plot(parameter_of_interest_1 = "Zn_K", parameter_of_interest_2="Sr_K")
-sample_names = ['a_Å', 'ACS_parallel_c_nm', 'ACS_perpendicular_c_nm', 'c_Å', 'Ca_K', 'scale', 'Sr_K', 'texture', 'Zn_K']
-data_dict = load_data()
-X = np.array([(data_dict[idx]['Zn_K']) for idx in sample_numbers])
-pca_projection(X, 3)
+##  scrontium and zinc should be careful with substituting with zero
 
+
+dat = centered_data_nan_to_zero(1, parameter_of_interest='Ca_K')
+fig, ax = plt.subplots()
+
+im = ax.matshow(dat, cmap = "nipy_spectral", vmin=0, vmax=1000)
+fig.colorbar(im)
+plt.show()
 # TODO: compare dentine / cementum, compare populations in dentine
