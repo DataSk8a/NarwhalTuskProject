@@ -1,0 +1,40 @@
+First: build table | x | y | tissue | dist_to_boundary | Zn_K | Sr_K | Ca_K | texture | scale | c_Å | a_Å | ACS_parallel_c_nm | ACS_perpendicular_c_nm |
+where tissue = 1 (cementum) or 0 (dentin)
+dist_to_boundary = distance from boundary (positive = cementum, negative = dentin)
+
+Second:
+    - Extract boundary (find interface pixels between tissues)
+    - Transform the distance
+        - for every pixel / data point:
+            negative distance is in dentin
+            positive distance is in cementum
+    - this is a common spatial coordinate system
+
+
+Now for the analysis:
+
+Part A - Compartment based comparison
+
+For each segment:
+Compute per-tissue summaries:
+        mean zn, sr, ca
+        mean texture
+        mean scale
+        mean cÅ, aÅ
+        mean ACS parallel
+        mean ACS perpendicular
+and reduce the segment to | Segment | Tissue | Zn | Sr | Ca | texture | scale | ... |
+then we can check:
+    - Is Zn higher in cementum than dentin?
+    - Is Ca concentration more stable in dentin?
+    - Are crystals larger in cementum?
+    - Is texture (alignment) stronger in one tissue?
+use paired anaysis:
+- paired t-tests (if normal)
+wilcoxon signed-rank (chatgpt suggestion, since it is robust)
+and if multiple segments per tooth, we can do a mixed model:
+measurement ~tissue + (1 | segment)
+
+Part b: Distance-to-Boundary Gradient Analysis
+1: Bin by distance in nm (remember to center around boundary)
+2:
