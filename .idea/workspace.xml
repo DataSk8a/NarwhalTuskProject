@@ -6,6 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="trying to make nans work">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotsnippet.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotsnippet.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,7 +70,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "Maries__work",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/ParaNarwhalTuskProject",
     "settings.editor.selected.configurable": "preferences.lookFeel"

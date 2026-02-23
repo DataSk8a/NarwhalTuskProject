@@ -1,7 +1,7 @@
 Explanations of variables:
 \\ \\
-cementum_mask: 1 is cementum side, 
-dentin_mask: 0 is dentine side.
+cementum_mask: 1 is cementum side, 0 is dentine side.
+dentin_mask: reversed cementum_mask
 002_peak_pos: position of a given peak in the diffraction data - IGNORE
 310_peak_pos: position of a given peak in the diffraction data - IGNORE
 a_Å: width of unit cell (size of the repeating unit building up the crystals), units 0.1 nm = 1 Å - USE
