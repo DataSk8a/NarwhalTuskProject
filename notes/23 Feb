@@ -1,0 +1,23 @@
+Q
+- dentin/cementum plot's NaN : No cementum on partition 1 & 2
+- dealing with NaNs : use
+- is cropping the data an option? : not really
+- spatial info necessarily lost? : Yes, but it is very complicated so omitted for now
+
+-----------------------------------------
+23 Feb
+Crystal graphic parameters
+1 2 5 7 beam effect, not too damaged
+xray mechanism : electron flying around in a ring causes curved stripes
+scanning parameters might affect tusk sample
+sanding (paper) might also affect the xray result
+
+-----------------------------------------
+Finding
+No really correlation between scale and variations.
+
+-----------------------------------------
+* separating cementum & dentin parts with Sr & Zn concentrations by layering the plots
+* local means, compare with Tobias' result
+* Linear discriminant analysis + PCA
+* NMF

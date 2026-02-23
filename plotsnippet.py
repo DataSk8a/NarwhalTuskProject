@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 dataset_dict = load_data()
 
 ### idx selects sample number
-idx = 2
+idx = 15
 
 a_Å = dataset_dict[idx]['a_Å']
 srk = dataset_dict[idx]['Sr_K']
@@ -24,7 +24,7 @@ cementum = dataset_dict[idx]['cementum_mask']
 
 ## plot snippet with inferno, use "bone" for black/white
 fig, ax = plt.subplots()
-im = ax.matshow(scale, cmap = "inferno")
+im = ax.matshow(Zn_K, cmap = "Greys")
 fig.colorbar(im)
 plt.show()
 
