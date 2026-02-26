@@ -2,18 +2,16 @@ from starter_tusk import load_data, sample_numbers
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import Normalizer, StandardScaler
 
-data_dict = load_data()
-
-def NaNs_to_mean(index, parameter_of_interest):
+def NaNs_to_mean(data, index, parameter_of_interest):
     '''
 
     :param index: index of the sample
     :param parameter_of_interest: the parameter of interest as a string
     :return: the data set where nans are substituted by the mean
     '''
-    X = np.array(data_dict[index][parameter_of_interest])
+    X = np.array(data[index][parameter_of_interest])
 
     # Replace NaNs with means
     col_mean = np.nanmean(X, axis=0)
@@ -69,8 +67,6 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_li
     plt.tight_layout()
     plt.show()
 
-
-
 # choose from README:
 # a_Å, ACS_parallel_c_nm, ACS_perpendicular_c_nm, c_Å, Ca_K,
 # scale, Sr_K, texture, (volume_Å^3), Zn_K, dentin_mask, cementum_mask
@@ -78,6 +74,6 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_li
 # choose from index:
 # 1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18
 
-PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
+# PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
 
 # TODO: compare dentine / cementum, compare populations in dentine
