@@ -2,3 +2,30 @@
 2. plot cluster with data before and after pca, then compare
 3. why cementum/dentin mask not done
 
+note
+Try to find some kind of pattern from the 12 pca plots, try seaborn package
+symmetrical? influenced by the thickness. Dense: difficult to make a sample completely flat
+a, c, crystallite (crystallines) : more noisy, more independent from thickness
+
+apply pca to crystalline parameters
+- explain subspace of the data
+- seems to be highly co-located
+
+account spatial (for further research)
+- eucledian distance to define the distance between the layers
+- growth layers super thin, pixels matter
+- definition of a distance
+- goal : new map to use as a data
+- top and data
+
+cementum dentin size difference
+- suggestion : crop the mask
+#WARNING : becareful to crop the original mask, compare to the original one they'll send.
+
+LDA can be done to cementum and dentin
+
+idea : trend in the full dataset
+
+conclusive across samples? ideally yes, considering sea water dissolves the cementum part
+
+hypothesis 2/3 part works might also be conclusive

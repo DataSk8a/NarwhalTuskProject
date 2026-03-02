@@ -24,7 +24,7 @@ cementum = dataset_dict[idx]['cementum_mask']
 
 ## plot snippet with inferno, use "bone" for black/white
 fig, ax = plt.subplots()
-im = ax.matshow(Zn_K, cmap = "Greys")
+im = ax.matshow(texture, cmap = "Greys")
 fig.colorbar(im)
 plt.show()
 
