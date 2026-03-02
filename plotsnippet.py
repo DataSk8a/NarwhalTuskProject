@@ -8,17 +8,19 @@ dataset_dict = load_data()
 ### idx selects sample number
 idx = 15
 
-a_Å = dataset_dict[idx]['a_Å']
-srk = dataset_dict[idx]['Sr_K']
-ACS_parallel_c_nm = dataset_dict[idx]['ACS_parallel_c_nm']
-ACS_perpendicular_c_nm = dataset_dict[idx]['ACS_perpendicular_c_nm']
-c_Å = dataset_dict[idx]['c_Å']
-Ca_K =dataset_dict[idx]['Ca_K']
-scale = dataset_dict[idx]['scale']
-Sr_K = dataset_dict[idx]['Sr_K']
-texture = dataset_dict[idx]['texture']
-# volume_Å_3 = dataset_dict[idx]['volume_Å_3'] # this one is to be ignored for now
-Zn_K = dataset_dict[idx]['Zn_K']
+a_Å = dataset_dict[idx]['a_Å'] # width of unit cell (size of the repeating unit building up the crystals), units 0.1 nm = 1 Å
+c_Å = dataset_dict[idx]['c_Å'] # length of unit cell (size of the repeating unit building up the crystals), units 0.1 nm = 1 Å
+
+ACS_parallel_c_nm = dataset_dict[idx]['ACS_parallel_c_nm'] #average size of crystals parallel to the c-axis in nm
+ACS_perpendicular_c_nm = dataset_dict[idx]['ACS_perpendicular_c_nm'] #average size of crystals perpendicular to the c-axis (and thus in the plane containing the a-axis) in nm
+
+scale = dataset_dict[idx]['scale'] # amount of crystal unit cells in a given pixel determined from the diffraction data
+texture = dataset_dict[idx]['texture'] #measure of how far crystals are from being randomly oriented. For random orientation texture is 1 and for perfect alignment on one direction it is infinite
+
+Ca_K =dataset_dict[idx]['Ca_K'] #quantification of Ca content
+Sr_K = dataset_dict[idx]['Sr_K'] #quantification of Sr content
+Zn_K = dataset_dict[idx]['Zn_K'] #quantification of Zn content
+
 dentin = dataset_dict[idx]['dentin_mask']
 cementum = dataset_dict[idx]['cementum_mask']
 
