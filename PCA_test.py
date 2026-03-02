@@ -4,7 +4,8 @@ import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import Normalizer, StandardScaler
 
-def NaNs_to_mean(data, index, parameter_of_interest):
+data = load_data()
+def NaNs_to_mean(index, parameter_of_interest):
     '''
 
     :param index: index of the sample
@@ -74,6 +75,6 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_li
 # choose from index:
 # 1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18
 
-# PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
+PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
 
 # TODO: compare dentine / cementum, compare populations in dentine
