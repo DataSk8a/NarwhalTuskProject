@@ -3,12 +3,12 @@ import matplotlib.pyplot as plt
 import numpy as np
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
-
+ 
 dataset_dict = load_data()
 
 ### idx selects sample number
 #sample_numbers = [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18]
-idx = 18
+idx = 4
 
 a_Å = dataset_dict[idx]['a_Å']
 srk = dataset_dict[idx]['Sr_K']
@@ -27,6 +27,8 @@ cementum = dataset_dict[idx]['cementum_mask']
 #----------------------------------------------------------------------------------
 fig, axes = plt.subplots(1, 3)
 
+
+
 im1 = axes[0].imshow(Sr_K, cmap="inferno")
 axes[0].contour(cementum, levels=[0.5], colors='lime', linewidths=1)
 axes[0].set_title("Sr_K")
@@ -42,3 +44,4 @@ axes[2].set_title("Ca_K")
 fig.suptitle(f"Sample Number {idx}", fontsize=16)
 plt.tight_layout()
 plt.show()
+

@@ -6,7 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added notes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotsnippet.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotsnippet.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cd_lined.py" beforeDir="false" afterPath="$PROJECT_DIR$/cd_lined.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,30 +44,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.PCA_test.executor": "Run",
-    "Python.Process.executor": "Run",
-    "Python.ScZkCorrelation.executor": "Run",
-    "Python.cd_lined.executor": "Run",
-    "Python.plotsnippet.executor": "Run",
-    "Python.starter_tusk.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "ai.playground.ignore.import.keys.banner.in.settings": "true",
-    "git-widget-placeholder": "Gabys__work",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/gabyf/PycharmProjects/ParaNarwhalTuskProject/NMF",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.PCA_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Process.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ScZkCorrelation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cd_lined.executor&quot;: &quot;Run&quot;,
+    &quot;Python.dim.executor&quot;: &quot;Run&quot;,
+    &quot;Python.medium ex.executor&quot;: &quot;Run&quot;,
+    &quot;Python.plotsnippet.executor&quot;: &quot;Run&quot;,
+    &quot;Python.starter_tusk.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Gabys__work&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/gabyf/PycharmProjects/ParaNarwhalTuskProject/NMF&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\gabyf\PycharmProjects\ParaNarwhalTuskProject\NMF" />
@@ -89,7 +92,9 @@
       <option name="presentableId" value="Default" />
       <updated>1770890024229</updated>
       <workItem from="1771426994058" duration="1216000" />
-      <workItem from="1771821911382" duration="15930000" />
+      <workItem from="1771821911382" duration="20707000" />
+      <workItem from="1772098011965" duration="4410000" />
+      <workItem from="1772437152158" duration="293000" />
     </task>
     <task id="LOCAL-00001" summary="py files">
       <option name="closed" value="true" />
@@ -147,7 +152,15 @@
       <option name="project" value="LOCAL" />
       <updated>1771844619059</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="added notes">
+      <option name="closed" value="true" />
+      <created>1771857789591</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1771857789591</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -171,9 +184,11 @@
     <option name="LAST_COMMIT_MESSAGE" value="added notes" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$medium_ex.coverage" NAME="medium ex Coverage Results" MODIFIED="1772102753973" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$starter_tusk.coverage" NAME="starter_tusk Coverage Results" MODIFIED="1771845773444" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$dim.coverage" NAME="dim Coverage Results" MODIFIED="1772103273363" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$Process.coverage" NAME="Process Coverage Results" MODIFIED="1771857490642" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$plotsnippet.coverage" NAME="plotsnippet Coverage Results" MODIFIED="1771855974273" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$cd_lined.coverage" NAME="cd_lined Coverage Results" MODIFIED="1771857714040" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$cd_lined.coverage" NAME="cd_lined Coverage Results" MODIFIED="1772103452834" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
