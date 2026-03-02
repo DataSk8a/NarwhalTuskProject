@@ -10,12 +10,10 @@ def load_data():
     dataset_dict = {}
     for sample_number in sample_numbers:
             # Load data
-            print(sample_number)
             dataset_dict[sample_number] = {}
             data_file = rf'{dataPath}\Nar%d_cut2_ROI.h5' % sample_number
             with h5py.File(data_file, 'r') as f:
                 for key in f:
                     dataset_dict[sample_number][key] = f[key][()]
+    print("Data loaded successfully")
     return dataset_dict
-
-load_data()
