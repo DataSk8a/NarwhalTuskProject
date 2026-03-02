@@ -6,8 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added notes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cd_lined.py" beforeDir="false" afterPath="$PROJECT_DIR$/cd_lined.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/dim.py" beforeDir="false" afterPath="$PROJECT_DIR$/dim.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/starter_tusk.py" beforeDir="false" afterPath="$PROJECT_DIR$/starter_tusk.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -207,10 +207,10 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$medium_ex.coverage" NAME="medium ex Coverage Results" MODIFIED="1772102753973" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$starter_tusk.coverage" NAME="starter_tusk Coverage Results" MODIFIED="1771845773444" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$dim.coverage" NAME="dim Coverage Results" MODIFIED="1772445453504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$starter_tusk.coverage" NAME="starter_tusk Coverage Results" MODIFIED="1772446187181" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$dim.coverage" NAME="dim Coverage Results" MODIFIED="1772446243669" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$Process.coverage" NAME="Process Coverage Results" MODIFIED="1771857490642" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$plotsnippet.coverage" NAME="plotsnippet Coverage Results" MODIFIED="1772443961187" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$cd_lined.coverage" NAME="cd_lined Coverage Results" MODIFIED="1772444655996" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$cd_lined.coverage" NAME="cd_lined Coverage Results" MODIFIED="1772446208146" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

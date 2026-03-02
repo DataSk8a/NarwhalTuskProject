@@ -23,7 +23,7 @@ dentin = dataset_dict[idx]['dentin_mask']
 cementum = dataset_dict[idx]['cementum_mask']
 
 print(dentin.shape)
-print(Sr_K[,3:300].shape)
+print(Sr_K.shape)
 #Sr_K_cropped = np.delete(Sr_K, [0:79], 1)
 #print(Sr_K_cropped.shape)
 
