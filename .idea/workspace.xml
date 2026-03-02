@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added notes">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/notes/23 Feb" beforeDir="false" afterPath="$PROJECT_DIR$/notes/0223" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/notes/9 Feb" beforeDir="false" afterPath="$PROJECT_DIR$/notes/0209" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/notes/to ask" beforeDir="false" afterPath="$PROJECT_DIR$/notes/0302" afterDir="false" />
-    </list>
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added notes" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -170,7 +165,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772440920893</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="added notes">
+      <option name="closed" value="true" />
+      <created>1772441449072</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1772441449072</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
