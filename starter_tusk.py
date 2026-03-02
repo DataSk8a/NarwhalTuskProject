@@ -4,8 +4,8 @@ from os import environ
 
 sample_numbers = [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18]
 sample_crops = {
-    1:  (1,  80), #1, ..., 79
-    2:  (1, 190),      # 1, ..., 189
+    1:  (1,  80),
+    2:  (1, 190),
     4:  (3, 211),
     5:  (2, 204),
     7:  (2, 204),
@@ -32,7 +32,8 @@ def load_data():
     # crop data
     for sample_number in sample_numbers:
         for key in dataset_dict[sample_number]:
-            dataset_dict[sample_number][key] = np.array(dataset_dict[sample_number][key])[:,sample_crops[sample_number][0]:sample_crops[sample_number][1]]
+            if key != "cementum_mask" and key != "dentin_mask":
+                dataset_dict[sample_number][key] = np.array(dataset_dict[sample_number][key])[:,sample_crops[sample_number][0]:sample_crops[sample_number][1]]
 
     print("Data loaded successfully")
     return dataset_dict
