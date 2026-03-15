@@ -3,10 +3,12 @@
 
 import matplotlib.pyplot as plt
 
-def plot_snippet(data, cmap = "inferno"):
+from starter_tusk import load_data
+def plot_snippet(data, cmap = "inferno", mask = None):
     ## plot snippet with inferno, use "bone" for black/white
     fig, ax = plt.subplots()
 
     im = ax.matshow(data, cmap=cmap)
+    ax.contour(mask, levels=[0.5], colors='lime', linewidths=1)
     fig.colorbar(im)
     plt.show()

@@ -1,18 +1,19 @@
-from starter_tusk import load_data, sample_numbers
+from starter_tusk import load_data_as_one, load_data, sample_numbers, sample_names
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
-from sklearn.preprocessing import Normalizer, StandardScaler
+from sklearn.preprocessing import StandardScaler
+import seaborn as sns
 
+data_conc = load_data_as_one()
 data = load_data()
-def NaNs_to_mean(index, parameter_of_interest):
+def NaNs_to_mean(X):
     '''
 
     :param index: index of the sample
     :param parameter_of_interest: the parameter of interest as a string
     :return: the data set where nans are substituted by the mean
     '''
-    X = np.array(data[index][parameter_of_interest])
 
     # Replace NaNs with means
     col_mean = np.nanmean(X, axis=0)
@@ -21,6 +22,17 @@ def NaNs_to_mean(index, parameter_of_interest):
     X[idxs] = np.take(col_mean, idxs[1])
 
     return X
+
+def PCA_full(n_samples = 12):
+
+    pca = PCA(n_components=5)
+
+    key = "Sr_K"
+    for i in range(len(data_conc)):
+        X = NaNs_to_mean(np.array(data_conc[key][i]))
+        pca.fit(X)
+        plt.scatter(X)
+        plt.show()
 
 
 def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_list):
@@ -40,8 +52,10 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_li
     axes = np.array(axes).reshape(-1)  # flatten in case of single row/column
 
     for i, idx in enumerate(idx_list):
-        X1 = NaNs_to_mean(idx, parameter_of_interest_1)
-        X2 = NaNs_to_mean(idx, parameter_of_interest_2)
+        X1 = data[idx][parameter_of_interest_1]
+        X2 = data[idx][parameter_of_interest_2]
+        X1 = NaNs_to_mean(X1)
+        X2 = NaNs_to_mean(X2)
 
         flat1 = X1.flatten()
         flat2 = X2.flatten()
@@ -75,6 +89,6 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_li
 # choose from index:
 # 1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18
 
-PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
-
+# PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
+# PCA_full()
 # TODO: compare dentine / cementum, compare populations in dentine
