@@ -13,13 +13,16 @@ sample = data[sample_nr]
 
 # CHANGE THIS:
 variables = {
-    # "scale": sample["scale"],
-    "Sr_K": sample["Sr_K"],
-    "Zn_K": sample["Zn_K"],
-    # "Ca_K": sample["Ca_K"],
+    # GROUP ZERO: a_Å, c_Å, ACS_parallel, ACS_perpendicular, texture
     "a_Å": sample["a_Å"],
+    "c_Å": sample["c-Å"],
     "ACS_parallel_c_nm": sample["ACS_parallel_c_nm"],
     "ACS_perpendicular_c_nm": sample["ACS_perpendicular_c_nm"],
+    "texture": sample["texture"],
+    # GROUP ONE: Sr_K, Zn_K, a_Å
+    # "Sr_K": sample["Sr_K"],
+    # "Zn_K": sample["Zn_K"],
+    # "a_Å": sample["a_Å"],
     # Compute distance to boundary? #
 }
 
