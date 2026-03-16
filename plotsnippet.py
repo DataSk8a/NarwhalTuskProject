@@ -3,7 +3,6 @@
 
 import matplotlib.pyplot as plt
 
-from starter_tusk import load_data
 def plot_snippet(data, cmap = "inferno", mask = None):
     ## plot snippet with inferno, use "bone" for black/white
     fig, ax = plt.subplots()
