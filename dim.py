@@ -6,7 +6,7 @@ from sklearn.preprocessing import StandardScaler
 
 dataset_dict = load_data()
 
-idx = 18
+idx = 16
 
 a_Å = dataset_dict[idx]['a_Å']
 srk = dataset_dict[idx]['Sr_K']
