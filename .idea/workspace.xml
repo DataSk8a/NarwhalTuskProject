@@ -4,14 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added notes">
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="trying to make nans work">
+      <change afterPath="$PROJECT_DIR$/tests (1).ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Heterogeneous biomineralization of tusk.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dim.py" beforeDir="false" afterPath="$PROJECT_DIR$/dim.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/manuscript_ARodriguez-Palomo_2025_NatCommun_R2.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/medium ex.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/tests.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tusk_snippets.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests.ipynb" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,8 +17,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Jupyter Notebook" />
         <option value="Python Script" />
+        <option value="Jupyter Notebook" />
       </list>
     </option>
   </component>
@@ -43,7 +39,17 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/DataSk8a/ParaNarwhalTuskProject.git&quot;,
-    &quot;accountId&quot;: &quot;631320b7-d226-4a60-b39d-7c154642e990&quot;
+    &quot;accountId&quot;: &quot;eb361064-5093-415b-afb5-b6cc2fa1aad8&quot;
+  },
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
+    },
+    &quot;owner&quot;: &quot;DataSk8a&quot;,
+    &quot;repository&quot;: &quot;ParaNarwhalTuskProject&quot;
   }
 }</component>
   <component name="ProjectColorInfo">{
@@ -54,42 +60,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.PCA_test.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Process.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ScZkCorrelation.executor&quot;: &quot;Run&quot;,
-    &quot;Python.cd_lined.executor&quot;: &quot;Run&quot;,
-    &quot;Python.dim.executor&quot;: &quot;Run&quot;,
-    &quot;Python.medium ex.executor&quot;: &quot;Run&quot;,
-    &quot;Python.plotsnippet.executor&quot;: &quot;Run&quot;,
-    &quot;Python.starter_tusk.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Gabys__work&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/gabyf/PycharmProjects/ParaNarwhalTuskProject/NMF&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.NMF.executor": "Run",
+    "Python.PCA_test.executor": "Run",
+    "Python.ScZkCorrelation.executor": "Run",
+    "Python.plotsnippet.executor": "Run",
+    "Python.starter_tusk.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "Gabys__work",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/gabyf/PycharmProjects/ParaNarwhalTuskProject",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\gabyf\PycharmProjects\ParaNarwhalTuskProject\NMF" />
+      <recent name="C:\Users\gabyf\PycharmProjects\ParaNarwhalTuskProject" />
     </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
+        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
       </set>
     </attachedChunks>
   </component>
@@ -100,10 +96,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1770890024229</updated>
-      <workItem from="1771426994058" duration="1216000" />
-      <workItem from="1771821911382" duration="20707000" />
-      <workItem from="1772098011965" duration="4410000" />
-      <workItem from="1772437152158" duration="293000" />
     </task>
     <task id="LOCAL-00001" summary="py files">
       <option name="closed" value="true" />
@@ -145,51 +137,56 @@
       <option name="project" value="LOCAL" />
       <updated>1771228709082</updated>
     </task>
-    <task id="LOCAL-00006" summary="added notes">
+    <task id="LOCAL-00006" summary="pca update...">
       <option name="closed" value="true" />
-      <created>1771843876315</created>
+      <created>1771239317909</created>
       <option name="number" value="00006" />
       <option name="presentableId" value="LOCAL-00006" />
       <option name="project" value="LOCAL" />
-      <updated>1771843876315</updated>
+      <updated>1771239317909</updated>
     </task>
-    <task id="LOCAL-00007" summary="added notes">
+    <task id="LOCAL-00007" summary="updates">
       <option name="closed" value="true" />
-      <created>1771844619059</created>
+      <created>1771243141780</created>
       <option name="number" value="00007" />
       <option name="presentableId" value="LOCAL-00007" />
       <option name="project" value="LOCAL" />
-      <updated>1771844619059</updated>
+      <updated>1771243141780</updated>
     </task>
-    <task id="LOCAL-00008" summary="added notes">
+    <task id="LOCAL-00008" summary="trying to make nans work">
       <option name="closed" value="true" />
-      <created>1771857789591</created>
+      <created>1771789744523</created>
       <option name="number" value="00008" />
       <option name="presentableId" value="LOCAL-00008" />
       <option name="project" value="LOCAL" />
-      <updated>1771857789591</updated>
+      <updated>1771789744523</updated>
     </task>
-    <task id="LOCAL-00009" summary="added notes">
+    <task id="LOCAL-00009" summary="trying to make nans work:(">
       <option name="closed" value="true" />
-      <created>1772440920893</created>
+      <created>1771794375600</created>
       <option name="number" value="00009" />
       <option name="presentableId" value="LOCAL-00009" />
       <option name="project" value="LOCAL" />
-      <updated>1772440920893</updated>
+      <updated>1771794375600</updated>
     </task>
-    <task id="LOCAL-00010" summary="added notes">
+    <task id="LOCAL-00010" summary="trying to make nans work">
       <option name="closed" value="true" />
-      <created>1772441449072</created>
+      <created>1771832459975</created>
       <option name="number" value="00010" />
       <option name="presentableId" value="LOCAL-00010" />
       <option name="project" value="LOCAL" />
-      <updated>1772441449072</updated>
+      <updated>1771832459975</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="cropped data when loading">
+      <option name="closed" value="true" />
+      <created>1772445853512</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1772445853512</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
-  </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -205,15 +202,11 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="py files" />
     <MESSAGE value="experiments with PCA and plotting values" />
-    <MESSAGE value="added notes" />
-    <option name="LAST_COMMIT_MESSAGE" value="added notes" />
-  </component>
-  <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$medium_ex.coverage" NAME="medium ex Coverage Results" MODIFIED="1772102753973" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$starter_tusk.coverage" NAME="starter_tusk Coverage Results" MODIFIED="1772446187181" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$dim.coverage" NAME="dim Coverage Results" MODIFIED="1772446243669" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$Process.coverage" NAME="Process Coverage Results" MODIFIED="1771857490642" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$plotsnippet.coverage" NAME="plotsnippet Coverage Results" MODIFIED="1772443961187" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ParaNarwhalTuskProject$cd_lined.coverage" NAME="cd_lined Coverage Results" MODIFIED="1772446208146" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <MESSAGE value="pca update..." />
+    <MESSAGE value="updates" />
+    <MESSAGE value="trying to make nans work:(" />
+    <MESSAGE value="trying to make nans work" />
+    <MESSAGE value="cropped data when loading" />
+    <option name="LAST_COMMIT_MESSAGE" value="cropped data when loading" />
   </component>
 </project>
