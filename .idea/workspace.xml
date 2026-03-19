@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="trying to make nans work">
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="changed tests file">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tests.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/tests.ipynb" afterDir="false" />
     </list>
@@ -59,22 +59,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.PCA_test.executor": "Run",
-    "Python.ScZkCorrelation.executor": "Run",
-    "Python.plotsnippet.executor": "Run",
-    "Python.starter_tusk.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "Maries__work",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/ParaNarwhalTuskProject",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.PCA_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ScZkCorrelation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.plotsnippet.executor&quot;: &quot;Run&quot;,
+    &quot;Python.starter_tusk.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Maries__work&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/ParaNarwhalTuskProject&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -178,7 +178,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772445853512</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="changed tests file">
+      <option name="closed" value="true" />
+      <created>1773660491554</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1773660491554</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -200,6 +208,7 @@
     <MESSAGE value="trying to make nans work:(" />
     <MESSAGE value="trying to make nans work" />
     <MESSAGE value="cropped data when loading" />
-    <option name="LAST_COMMIT_MESSAGE" value="cropped data when loading" />
+    <MESSAGE value="changed tests file" />
+    <option name="LAST_COMMIT_MESSAGE" value="changed tests file" />
   </component>
 </project>
