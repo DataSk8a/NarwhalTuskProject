@@ -4,9 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="looks like nmf does not work..">
-      <change afterPath="$PROJECT_DIR$/NMF_new.ipynb" afterDir="false" />
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="new nmf file">
+      <change afterPath="$PROJECT_DIR$/nans_treatment.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plotsnippet.py" beforeDir="false" afterPath="$PROJECT_DIR$/plotsnippet.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/starter_tusk.py" beforeDir="false" afterPath="$PROJECT_DIR$/starter_tusk.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,7 +39,7 @@
     </favorite-branches>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main" />
+        <entry key="$PROJECT_DIR$" value="TobiasWork" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
