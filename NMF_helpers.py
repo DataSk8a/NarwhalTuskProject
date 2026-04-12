@@ -1,7 +1,6 @@
 import numpy as np
 from sklearn.decomposition import NMF
 from sklearn.metrics import mean_squared_error
-import pandas as pd
 
 def concatenate_matrices(X):
     A = np.asarray(X[0]).ravel()
@@ -50,5 +49,6 @@ def NMF_new(optimal_rank, df):
     model = NMF(n_components=optimal_rank, init="nndsvda")
     model.fit(df)
     W = model.fit_transform(df)  # Feature matrix
-    H = model.components_  # Coefficient matrix
-    return W, H
+    for component in model.components_:
+        print(component)
+        # Coefficient matrix
