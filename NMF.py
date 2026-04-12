@@ -15,7 +15,7 @@ sample = data[sample_nr]
 variables = {
     # GROUP ZERO: a_Å, c_Å, ACS_parallel, ACS_perpendicular, texture
     "a_Å": sample["a_Å"],
-    "c_Å": sample["c-Å"],
+    "c_Å": sample["c_Å"],
     "ACS_parallel_c_nm": sample["ACS_parallel_c_nm"],
     "ACS_perpendicular_c_nm": sample["ACS_perpendicular_c_nm"],
     "texture": sample["texture"],
