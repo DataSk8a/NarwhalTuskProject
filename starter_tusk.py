@@ -38,7 +38,7 @@ def load_data():
             if key != "cementum_mask" and key != "dentin_mask":
                 dataset_dict[sample_number][key] = np.array(dataset_dict[sample_number][key])[:,sample_crops[sample_number][0]:sample_crops[sample_number][1]]
 
-    print("Data loaded successfully")
+    # print("Data loaded successfully")
     return dataset_dict
 
 

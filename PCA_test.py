@@ -68,7 +68,7 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_li
         pca = PCA(n_components=2)
         X_pca = pca.fit_transform(X_scaled)
 
-        axes[i].scatter(X_pca[:, 0], X_pca[:, 1], s=1, alpha=0.15)
+        axes[i].scatter(X_pca[:, 0], X_pca[:, 1], s=1, alpha=0.1)
         axes[i].set_title(
             f"Sample {idx}: {parameter_of_interest_1} and {parameter_of_interest_2}\nExplainedVarianceRatio: "
             f"{pca.explained_variance_ratio_[0]:.2f}, {pca.explained_variance_ratio_[1]:.2f}")
