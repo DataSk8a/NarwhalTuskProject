@@ -34,7 +34,7 @@ def PCA_cluster_srk_scale_znk(idx, data):
         x1.flatten(),
         x2.flatten(),
         x3.flatten(),
-        #distance.flatten()
+        distance.flatten()
     ))
 
     valid_mask = ~np.isnan(X).any(axis=1)
