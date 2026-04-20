@@ -4,10 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="nmf tests in report">
-      <change afterPath="$PROJECT_DIR$/Time_series.py" afterDir="false" />
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="update">
+      <change afterPath="$PROJECT_DIR$/timeseries.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/ParaNarwhalTuskProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/ParaNarwhalTuskProject.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Main_Report.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Main_Report.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/NMF_new.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Time_series.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/nans_treatment.ipynb" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,8 +22,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Jupyter Notebook" />
         <option value="Python Script" />
+        <option value="Jupyter Notebook" />
       </list>
     </option>
   </component>
@@ -88,13 +93,13 @@
     "git-widget-placeholder": "Maries__work",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/ParaNarwhalTuskProject",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
 }]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
+        <option value="bundled-python-sdk-07523f343e4f-968fe969f28a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.28539.27" />
       </set>
     </attachedChunks>
   </component>
@@ -234,7 +239,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776001573455</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="update">
+      <option name="closed" value="true" />
+      <created>1776668696664</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1776668696664</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -260,6 +273,7 @@
     <MESSAGE value="looks like nmf does not work.." />
     <MESSAGE value="treat nans" />
     <MESSAGE value="made report and tried to actually do the NMF. not working yet. lots of helper functions, we will clean up later." />
-    <option name="LAST_COMMIT_MESSAGE" value="made report and tried to actually do the NMF. not working yet. lots of helper functions, we will clean up later." />
+    <MESSAGE value="update" />
+    <option name="LAST_COMMIT_MESSAGE" value="update" />
   </component>
 </project>
