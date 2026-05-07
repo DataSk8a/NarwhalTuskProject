@@ -1,7 +1,6 @@
-import numpy as np
 from sklearn.decomposition import NMF
 from sklearn.preprocessing import MinMaxScaler
-from starter_tusk import load_data
+from helper_functions import *
 import matplotlib.pyplot as plt
 
 data = load_data()

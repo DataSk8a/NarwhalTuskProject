@@ -1,12 +1,7 @@
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
 import matplotlib.animation as animation
-from starter_tusk import load_data, sample_numbers
-from treat_nans import treat_nans
+from helper_functions import *
 from NMF_helpers import concatenate_matrices
 from sklearn.decomposition import NMF
-from nmfFlow import prepare_feature_stack
 data = load_data()
 
 feature_names = ["a_Å", "c_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "texture"] # edit this

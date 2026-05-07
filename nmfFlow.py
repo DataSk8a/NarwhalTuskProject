@@ -2,8 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import NMF
 
-from starter_tusk import load_data
-from treat_nans import treat_nans
+from helper_functions import *
 from NMF_helpers import concatenate_matrices
 
 

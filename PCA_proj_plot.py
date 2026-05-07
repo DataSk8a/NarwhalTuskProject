@@ -1,9 +1,8 @@
-from starter_tusk import load_data_as_one, load_data, sample_numbers, sample_names
+from helper_functions import *
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
-import seaborn as sns
 
 data_conc = load_data_as_one()
 data = load_data()
