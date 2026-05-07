@@ -9,7 +9,7 @@ feature_names = ["a_Å", "c_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", 
 # feature_names = ["a_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "c_Å", "scale", "Sr_K", "texture",
 #                 "volume_Å^3", "Zn_K"]
 
-def NMF_new(df):
+def NMF_df(df):
     model = NMF(n_components=3, init="nndsvd") #Nonnegative Double Singular Value Decomposition initialization
     model.fit(df)
     W = model.fit_transform(df)
@@ -26,7 +26,7 @@ def animate(frame):
         ax.clear()
     
     GROUP = concatenate_matrices([treat_nans(data[frame][name]) for name in feature_names])
-    V, W, H = NMF_new(GROUP)
+    V, W, H = NMF_df(GROUP)
 
     H = np.asarray(H, dtype=float)
     row_sums = H.sum(axis=1, keepdims=True)
