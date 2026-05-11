@@ -6,7 +6,7 @@ data = load_data()
 
 feature_names = ["a_Å", "c_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "texture"] # edit this
 # feature_names = ["Sr_K", "Zn_K", "a_Å"]
-# feature_names = ["a_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "c_Å", "scale", "Sr_K", "texture",
+# feature_names = ["a_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "Ca_K", "c_Å", "scale", "Sr_K", "texture",
 #                 "volume_Å^3", "Zn_K"]
 
 def NMF_df(df):

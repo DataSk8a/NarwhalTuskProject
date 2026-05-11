@@ -4,22 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="animation works!!">
-      <change afterPath="$PROJECT_DIR$/helper_functions.py" afterDir="false" />
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="fixed function name">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Main_Report.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Main_Report.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NMF.py" beforeDir="false" afterPath="$PROJECT_DIR$/NMF.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NMF_helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/NMF_helpers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PCA_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/PCA_proj_plot.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/animation_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/animation_file.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nmfFlow.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmfFlow.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nmfTobias.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/nmfTobias.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/plotsnippet.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/starter_tusk.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/testPlots_Tobias.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/testPlots_Tobias.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/tests.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/timeseries.ipynb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/treat_nans.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -273,7 +259,23 @@
       <option name="project" value="LOCAL" />
       <updated>1776681697429</updated>
     </task>
-    <option name="localTasksCounter" value="20" />
+    <task id="LOCAL-00020" summary="fixed main finally">
+      <option name="closed" value="true" />
+      <created>1778148175736</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1778148175736</updated>
+    </task>
+    <task id="LOCAL-00021" summary="fixed function name">
+      <option name="closed" value="true" />
+      <created>1778148306096</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1778148306096</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -301,6 +303,8 @@
     <MESSAGE value="update" />
     <MESSAGE value="updates" />
     <MESSAGE value="animation works!!" />
-    <option name="LAST_COMMIT_MESSAGE" value="animation works!!" />
+    <MESSAGE value="fixed main finally" />
+    <MESSAGE value="fixed function name" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixed function name" />
   </component>
 </project>
