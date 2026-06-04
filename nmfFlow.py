@@ -26,6 +26,10 @@ def prepare_feature_stack(sample, feature_list, include_cementum):
         treated_features.append(treated_feature[pixel_mask])
 
     X = concatenate_matrices(treated_features)
+    if X.shape[1] != len(feature_list):
+        raise ValueError(
+            f"Expected {len(feature_list)} feature columns, but built {X.shape[1]}."
+        )
     return X, pixel_mask
 
 
@@ -39,23 +43,30 @@ def build_component_maps(weights, pixel_mask, image_shape):
     return component_maps
 
 
-def run_nmf_flow(sample_index, feature_list, n_components, include_cementum, random_state=0):
+def run_nmf_flow(
+    sample_index,
+    feature_list,
+    n_components,
+    include_cementum,
+    random_state=0
+):
     """Run the NMF workflow for one sample."""
     sample = DATA[sample_index]
-    scaler = MinMaxScaler()
     X, pixel_mask = prepare_feature_stack(sample, feature_list, include_cementum)
-    scaled_X = scaler.fit_transform(X)
+    scaler = MinMaxScaler()
+    X_model = scaler.fit_transform(X)
 
     model = NMF(
         n_components=n_components,
         init="nndsvda",
-        max_iter=500,
-        random_state=random_state,
+        max_iter=2000,
+        random_state=random_state
     )
 
-    W = model.fit_transform(scaled_X)
+    W = model.fit_transform(X_model)
     H = model.components_
     component_maps = build_component_maps(W, pixel_mask, sample[feature_list[0]].shape)
+    relative_error = model.reconstruction_err_ / np.linalg.norm(X_model)
 
     return {
         "sample_index": sample_index,
@@ -64,11 +75,16 @@ def run_nmf_flow(sample_index, feature_list, n_components, include_cementum, ran
         "include_cementum": include_cementum,
         "sample": sample,
         "X": X,
+        "X_model": X_model,
+        "scaler": scaler,
         "W": W,
         "H": H,
         "pixel_mask": pixel_mask,
         "component_maps": component_maps,
         "reconstruction_error": model.reconstruction_err_,
+        "relative_reconstruction_error": relative_error,
+        "reconstructed_energy_fraction": 1 - relative_error**2,
+        "n_iter": model.n_iter_,
     }
 
 
@@ -80,6 +96,9 @@ def print_nmf_summary(results):
     print(f"n_components      : {results['n_components']}")
     print(f"include_cementum  : {results['include_cementum']}")
     print(f"reconstruction_err: {results['reconstruction_error']:.6f}")
+    print(f"relative_error    : {results['relative_reconstruction_error']:.2%}")
+    print(f"energy_rebuilt    : {results['reconstructed_energy_fraction']:.2%}")
+    print(f"iterations        : {results['n_iter']}")
 
     print("\nComponent loadings")
     for component_idx, component_values in enumerate(results["H"]):
@@ -124,7 +143,7 @@ def plot_component_maps(results):
 if __name__ == "__main__":
     results = run_nmf_flow(
         sample_index=16,
-        feature_list=["Sr_K", "Zn_K", "a_Å"],
+        feature_list=["Sr_K", "Zn_K", "a_Å", "c_Å", "Ca_K", "scale"],
         n_components=3,
         include_cementum=False,
     )

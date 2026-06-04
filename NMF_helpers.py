@@ -3,15 +3,10 @@ from sklearn.decomposition import NMF
 import matplotlib.pyplot as plt
 
 def concatenate_matrices(X):
-    A = np.asarray(X[0]).ravel()
-    B = np.asarray(X[1]).ravel()
-    C = np.asarray(X[2]).ravel()
-    if len(X) > 3:
-        D = np.asarray(X[3]).ravel()
-        E = np.asarray(X[4]).ravel()
-        return np.column_stack((A, B, C, D, E))
-
-    return np.column_stack((A, B, C))
+    """Flatten and stack any number of equally sized feature matrices."""
+    if not X:
+        raise ValueError("At least one feature matrix is required.")
+    return np.column_stack([np.asarray(feature).ravel() for feature in X])
 
 def NMF_new(optimal_rank, df):
     model = NMF(n_components=optimal_rank, init="nndsvda")
