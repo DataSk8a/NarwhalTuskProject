@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="fixed animation coloring">
-      <change afterPath="$PROJECT_DIR$/H_throughout.ipynb" afterDir="false" />
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="renamed &quot;tests&quot; to H_throughout.ipynb and fixed the plotting and file">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Main_Report.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Main_Report.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PCA_proj_plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/PCA_proj_plot.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nmfAcrossSamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmfAcrossSamples.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -283,7 +284,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780576243775</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="renamed &quot;tests&quot; to H_throughout.ipynb and fixed the plotting and file">
+      <option name="closed" value="true" />
+      <created>1780578648821</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1780578648821</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -313,6 +322,7 @@
     <MESSAGE value="simplified report outputs and code chunks" />
     <MESSAGE value="fixed &quot;weird&quot; plot in tests" />
     <MESSAGE value="fixed animation coloring" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixed animation coloring" />
+    <MESSAGE value="renamed &quot;tests&quot; to H_throughout.ipynb and fixed the plotting and file" />
+    <option name="LAST_COMMIT_MESSAGE" value="renamed &quot;tests&quot; to H_throughout.ipynb and fixed the plotting and file" />
   </component>
 </project>

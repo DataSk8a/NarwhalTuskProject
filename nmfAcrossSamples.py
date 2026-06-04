@@ -57,7 +57,7 @@ def apply_components_to_all_samples(nmf_results):
     }
 
 
-def plot_components_on_all_samples(sample_results, cmap="inferno"):
+def plot_components_on_all_samples(sample_results, cmap="inferno", percentile_trim = 2):
     """Plot each fixed component's spatial weights on all projected samples."""
     if not sample_results:
         raise ValueError("No sample results were provided.")
@@ -68,6 +68,15 @@ def plot_components_on_all_samples(sample_results, cmap="inferno"):
     rows = int(np.ceil(len(sample_indices) / cols))
 
     for component_index in range(n_components):
+        # Pool all values for this component across every sample, then trim outliers
+        all_values = np.concatenate([
+            sample_results[s]["component_maps"][component_index].ravel()
+            for s in sample_indices
+        ])
+        vmin = np.nanpercentile(all_values, percentile_trim)
+        vmax = np.nanpercentile(all_values, 100 - percentile_trim)
+        print(f"Component {component_index}: min={all_values.min():.4f}, max={all_values.max():.4f}, "
+              f"vmin={vmin:.4f}, vmax={vmax:.4f}")
         fig, axes = plt.subplots(
             rows,
             cols,
@@ -80,7 +89,7 @@ def plot_components_on_all_samples(sample_results, cmap="inferno"):
             component_map = sample_results[sample_index]["component_maps"][
                 component_index
             ]
-            image = axis.imshow(component_map, cmap=cmap)
+            image = axis.imshow(component_map, cmap=cmap, vmin = vmin, vmax = vmax)
             axis.set_title(f"Sample {sample_index}")
             axis.axis("off")
             fig.colorbar(image, ax=axis, fraction=0.046)

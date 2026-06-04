@@ -34,7 +34,7 @@ def PCA_full(n_samples = 12):
         plt.show()
 
 
-def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_list):
+def PCA_projection_plot(data, parameter_of_interest_1, parameter_of_interest_2, idx_list):
     '''
     :param parameter_of_interest_1: string containing param1
     :param parameter_of_interest_2: string containing param2
