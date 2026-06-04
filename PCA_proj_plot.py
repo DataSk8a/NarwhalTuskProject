@@ -90,4 +90,3 @@ def PCA_projection_plot(parameter_of_interest_1, parameter_of_interest_2, idx_li
 
 # PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
 # PCA_full()
-# TODO: compare dentine / cementum, compare populations in dentine

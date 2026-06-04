@@ -52,7 +52,7 @@ def load_data_as_one():
     for sample in data:
         for key, vals in data[sample].items():
             by_key[key].append(vals)
-    print("Data concatenated successfully")
+    # print("Data concatenated successfully")
     return by_key
 
 

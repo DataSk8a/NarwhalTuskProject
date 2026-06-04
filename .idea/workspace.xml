@@ -4,13 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added calcium to feature names in animaiton">
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="simplified report outputs and code chunks">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Main_Report.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Main_Report.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NMF_helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/NMF_helpers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/animation_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/animation_file.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PCA_proj_plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/PCA_proj_plot.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/helper_functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/helper_functions.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nmfFlow.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmfFlow.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/tests.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -76,25 +75,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.NMF.executor": "Run",
-    "Python.PCA_test.executor": "Run",
-    "Python.ScZkCorrelation.executor": "Run",
-    "Python.Time_series.executor": "Run",
-    "Python.animation_file.executor": "Run",
-    "Python.plotsnippet.executor": "Run",
-    "Python.starter_tusk.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "report__branch",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/ParaNarwhalTuskProject",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.NMF.executor&quot;: &quot;Run&quot;,
+    &quot;Python.PCA_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ScZkCorrelation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Time_series.executor&quot;: &quot;Run&quot;,
+    &quot;Python.animation_file.executor&quot;: &quot;Run&quot;,
+    &quot;Python.plotsnippet.executor&quot;: &quot;Run&quot;,
+    &quot;Python.starter_tusk.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;report__branch&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/ParaNarwhalTuskProject&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -254,7 +253,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776672773262</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="simplified report outputs and code chunks">
+      <option name="closed" value="true" />
+      <created>1780563454182</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1780563454182</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -281,6 +288,7 @@
     <MESSAGE value="made report and tried to actually do the NMF. not working yet. lots of helper functions, we will clean up later." />
     <MESSAGE value="update" />
     <MESSAGE value="updates" />
-    <option name="LAST_COMMIT_MESSAGE" value="updates" />
+    <MESSAGE value="simplified report outputs and code chunks" />
+    <option name="LAST_COMMIT_MESSAGE" value="simplified report outputs and code chunks" />
   </component>
 </project>
