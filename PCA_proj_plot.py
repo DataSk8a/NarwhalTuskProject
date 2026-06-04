@@ -3,6 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
+from matplotlib.colors import LogNorm
 
 # data_conc = load_data_as_one()
 # data = load_data()
@@ -34,7 +35,7 @@ def PCA_full(n_samples = 12):
         plt.show()
 
 
-def PCA_projection_plot(data, parameter_of_interest_1, parameter_of_interest_2, idx_list):
+def PCA_projection_plot(data, parameter_of_interest_1, parameter_of_interest_2, idx_list, cmap = "viridis"):
     '''
     :param parameter_of_interest_1: string containing param1
     :param parameter_of_interest_2: string containing param2
@@ -67,7 +68,15 @@ def PCA_projection_plot(data, parameter_of_interest_1, parameter_of_interest_2, 
         pca = PCA(n_components=2)
         X_pca = pca.fit_transform(X_scaled)
 
-        axes[i].scatter(X_pca[:, 0], X_pca[:, 1], s=1, alpha=0.1)
+        # this part is for the density coloring
+        h = axes[i].hist2d(
+            X_pca[:, 0], X_pca[:, 1],
+            bins=100,
+            cmap='viridis',
+            norm=LogNorm()  # log scale handles sparse vs dense regions better
+        )
+        plt.colorbar(h[3], ax=axes[i], label='Point count')
+
         axes[i].set_title(
             f"Sample {idx}: {parameter_of_interest_1} and {parameter_of_interest_2}\nExplainedVarianceRatio: "
             f"{pca.explained_variance_ratio_[0]:.2f}, {pca.explained_variance_ratio_[1]:.2f}")
@@ -87,6 +96,3 @@ def PCA_projection_plot(data, parameter_of_interest_1, parameter_of_interest_2, 
 
 # choose from index:
 # 1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18
-
-# PCA_projection_plot('Sr_K', 'scale', [1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18])
-# PCA_full()
