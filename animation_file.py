@@ -2,12 +2,13 @@ import matplotlib.animation as animation
 from helper_functions import *
 from NMF_helpers import concatenate_matrices
 from sklearn.decomposition import NMF
+from sklearn.preprocessing import MinMaxScaler
 data = load_data()
 
-feature_names = ["a_Å", "c_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "texture"] # edit this
+# feature_names = ["a_Å", "c_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "texture"] # edit this
 # feature_names = ["Sr_K", "Zn_K", "a_Å"]
 # feature_names = ["a_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "Ca_K", "c_Å", "scale", "Sr_K", "texture",
-#                 "volume_Å^3", "Zn_K"]
+                # "volume_Å^3", "Zn_K"]
 
 def NMF_df(df):
     model = NMF(n_components=3, init="nndsvd") #Nonnegative Double Singular Value Decomposition initialization
@@ -24,9 +25,10 @@ fig, axes = plt.subplots(1, n_components, figsize=(4 * n_components, 4))
 def animate(frame):
     for ax in axes:
         ax.clear()
-    
+    scaler = MinMaxScaler()
     GROUP = concatenate_matrices([treat_nans(data[frame][name]) for name in feature_names])
-    V, W, H = NMF_df(GROUP)
+    GROUP_scaled = scaler.fit_transform(GROUP)
+    V, W, H = NMF_df(GROUP_scaled)
 
     H = np.asarray(H, dtype=float)
     row_sums = H.sum(axis=1, keepdims=True)
@@ -45,5 +47,5 @@ def animate(frame):
     fig.suptitle(f"Sample {frame}")
 
 
-anim = animation.FuncAnimation(fig, animate, frames = sample_numbers, interval = 500)
+anim = animation.FuncAnimation(fig, animate, frames = sample_numbers, interval = 1000)
 plt.show()

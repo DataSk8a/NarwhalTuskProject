@@ -1,6 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import NMF
+from sklearn.preprocessing import MinMaxScaler
 
 from helper_functions import *
 from NMF_helpers import concatenate_matrices
@@ -19,7 +20,6 @@ def prepare_feature_stack(sample, feature_list, include_cementum):
     """Treat NaNs, apply the pixel mask, and build the NMF input matrix."""
     treated_features = []
     pixel_mask = build_pixel_mask(sample, include_cementum)
-
     for feature_name in feature_list:
         feature = np.asarray(sample[feature_name], dtype=float)
         treated_feature = treat_nans(feature)
@@ -42,7 +42,9 @@ def build_component_maps(weights, pixel_mask, image_shape):
 def run_nmf_flow(sample_index, feature_list, n_components, include_cementum, random_state=0):
     """Run the NMF workflow for one sample."""
     sample = DATA[sample_index]
+    scaler = MinMaxScaler()
     X, pixel_mask = prepare_feature_stack(sample, feature_list, include_cementum)
+    scaled_X = scaler.fit_transform(X)
 
     model = NMF(
         n_components=n_components,
@@ -51,7 +53,7 @@ def run_nmf_flow(sample_index, feature_list, n_components, include_cementum, ran
         random_state=random_state,
     )
 
-    W = model.fit_transform(X)
+    W = model.fit_transform(scaled_X)
     H = model.components_
     component_maps = build_component_maps(W, pixel_mask, sample[feature_list[0]].shape)
 

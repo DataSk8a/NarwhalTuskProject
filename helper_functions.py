@@ -58,20 +58,6 @@ def load_data_as_one():
 
 
 #### helpers to treat NaN's
-def transform_nans(data):
-    '''
-    :param data: a chunk as such: data[index][parameter]
-    :return: the snippet where bordering nans are zero, and nans within the sample are interpolated from row means
-    '''
-    result = data.copy()
-    for row in range(len(data)):
-        if not np.isnan(data[row][0]) and not np.isnan(data[row][-1]):
-            x = np.arange(len(data[row]))
-            mask = ~np.isnan(data[row])
-            result[row] = np.interp(x, x[mask], data[row][mask])
-        else:
-            result[row] = np.nan_to_num(data[row], nan=0)
-    return result
 
 
 def interpolate(row):
