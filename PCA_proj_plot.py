@@ -4,8 +4,8 @@ import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 
-data_conc = load_data_as_one()
-data = load_data()
+# data_conc = load_data_as_one()
+# data = load_data()
 def NaNs_to_mean(X):
     '''
 

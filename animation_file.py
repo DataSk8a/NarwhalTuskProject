@@ -5,7 +5,7 @@ from sklearn.decomposition import NMF
 from sklearn.preprocessing import MinMaxScaler
 data = load_data()
 
-# feature_names = ["a_Å", "c_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "texture"] # edit this
+feature_names = ["a_Å", "c_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "texture"] # edit this
 # feature_names = ["Sr_K", "Zn_K", "a_Å"]
 # feature_names = ["a_Å", "ACS_parallel_c_nm", "ACS_perpendicular_c_nm", "Ca_K", "c_Å", "scale", "Sr_K", "texture",
                 # "volume_Å^3", "Zn_K"]
@@ -34,12 +34,16 @@ def animate(frame):
     row_sums = H.sum(axis=1, keepdims=True)
     row_sums[row_sums == 0] = 1.0
     H_pct = 100.0 * H / row_sums
+    color_palette = ["#3BCEFF", "#5E72FF", "#0EE322", "#81FF42", "#E30ED4"]
+    label_color_map = {name: color_palette[i % len(color_palette)]
+                       for i, name in enumerate(feature_names)}
 
     for c in range(n_components):
         order = np.argsort(H_pct[c])[::-1]
         labels = [feature_names[i] for i in order]
         values = H_pct[c, order]
-        axes[c].bar(range(len(values)), values, color = ["#d29cff", "#FF9CFA", "#FF9CC9","#C9FF9C", "#9CFFD2"])
+        bar_colors = [label_color_map[label] for label in labels]
+        axes[c].bar(range(len(values)), values, color = bar_colors)
         axes[c].set_xticks(range(len(values)))
         axes[c].set_xticklabels(labels, rotation=45, ha="right")
         axes[c].set_ylabel("Contribution (%)")
