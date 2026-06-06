@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added multi-PCA/scree plot, up for discussion">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="fix multi-pca">
       <change beforePath="$PROJECT_DIR$/Main_Report.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Main_Report.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PCA_proj_plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/PCA_proj_plot.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -315,7 +313,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780585226235</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="fix multi-pca">
+      <option name="closed" value="true" />
+      <created>1780734586907</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1780734586907</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -349,6 +355,7 @@
     <MESSAGE value="fixed colormap on nmf_across_samples and fixed pca plot hardcoding" />
     <MESSAGE value="fixed colormap on PCA plot" />
     <MESSAGE value="added multi-PCA/scree plot, up for discussion" />
-    <option name="LAST_COMMIT_MESSAGE" value="added multi-PCA/scree plot, up for discussion" />
+    <MESSAGE value="fix multi-pca" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix multi-pca" />
   </component>
 </project>
