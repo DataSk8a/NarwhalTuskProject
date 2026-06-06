@@ -157,8 +157,6 @@ def PCA_projection_plot_multi(data, parameters, idx_list):
     plt.tight_layout()
     plt.show()
 
-    plot_contributions(pca, parameters)
-
 
 def plot_contributions(pca, parameters):
     loadings = pca.components_  # shape: (n_components, n_features)
