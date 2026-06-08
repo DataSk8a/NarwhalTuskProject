@@ -1,4 +1,7 @@
-from helper_functions import *
+'''
+This file contains plotting functions for the PCA part of the project.
+'''
+
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
