@@ -21,3 +21,6 @@ Group zero NMF: a_Å, c_Å, ACS_parallel, ACS_perpendicular, texture
 Group one NMF: Sr_K, Zn_K, a_Å
 
 Try to group (group zero)  and compare also with zinc,strontium
+
+
+Remember GAI declaration!

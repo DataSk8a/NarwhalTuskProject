@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import non_negative_factorization
 
-from nmfFlow import DATA, build_component_maps, prepare_feature_stack, run_nmf_flow, print_nmf_summary
+from nmf_code.nmfFlow import DATA, build_component_maps, prepare_feature_stack, run_nmf_flow, print_nmf_summary
 
 
 def apply_components_to_sample(nmf_results, sample_index):
