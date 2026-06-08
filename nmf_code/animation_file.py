@@ -1,6 +1,6 @@
 import matplotlib.animation as animation
 from helper_functions import *
-from NMF_helpers import concatenate_matrices
+from nmf_code.NMF_helpers import concatenate_matrices
 from sklearn.decomposition import NMF
 from sklearn.preprocessing import MinMaxScaler
 data = load_data()

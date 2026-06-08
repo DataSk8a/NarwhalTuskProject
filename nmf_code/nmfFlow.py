@@ -1,10 +1,8 @@
-import numpy as np
-import matplotlib.pyplot as plt
 from sklearn.decomposition import NMF
 from sklearn.preprocessing import MinMaxScaler
 
 from helper_functions import *
-from NMF_helpers import concatenate_matrices
+from nmf_code.NMF_helpers import concatenate_matrices
 
 
 DATA = load_data()
