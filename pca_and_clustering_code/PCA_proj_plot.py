@@ -22,6 +22,7 @@ def PCA_projection_plot(data, parameters, idx_list):
     :param data: data dictionary
     :param parameters: list of feature names as such: ["Sr_K", "scale", "Ca_K"]
     :param idx_list: indexes of samples as given by sample_numbers
+    :return: pca_objects as a dictionary indexed by sample
     '''
     ### setup the plot
     n_samples = len(idx_list)
@@ -50,15 +51,19 @@ def PCA_projection_plot(data, parameters, idx_list):
 
         zero_mask = (X == 0).all(axis = 1)
         for col_idx in range(X.shape[1]):
-            col_median = np.median(X[~zero_mask, col_idx])  # median of interior pixels only
+            col_median = np.median(X[~zero_mask, col_idx])  # median of non-zero pixels only
             X[zero_mask, col_idx] = col_median
 
         scaler = StandardScaler()
-        X_scaled = scaler.fit_transform(X) #fits just for inner pixels
+        X_scaled = scaler.fit_transform(X)
 
         pca = PCA(n_components=2)
         X_pca = pca.fit_transform(X_scaled)
 
+
+        # this part of the code is all about plotting. We create 100 bins,
+        # so that we can check the axes and plot according to density, This gives a density plot
+        # but runs way faster than a precise plot which calculates density for each point.
         h = axes[i].hist2d(
             X_pca[:, 0], X_pca[:, 1],
             bins=100,
@@ -72,6 +77,7 @@ def PCA_projection_plot(data, parameters, idx_list):
         )
         axes[i].set_xlabel("PC1")
         axes[i].set_ylabel("PC2")
+        # save the pca components so we can save them for later
         pca_objects[idx] = pca
 
     for j in range(len(idx_list), len(axes)):
@@ -92,9 +98,9 @@ def plot_contributions(pca, parameters):
     loadings = pca.components_  # shape: (n_components, n_features)
 
     fig, axes = plt.subplots(1, 2, figsize=(12, 4))
-    for pc_idx, ax in enumerate(axes):
+    for pc_idx, ax in enumerate(axes): # pc_idx goes from 1->2 since we are interested in PC1, PC2
         # bar plot with all parameters and the loadings from each component
-        ax.bar(parameters, loadings[pc_idx], color='blue', edgecolor='black')
+        ax.bar(parameters, loadings[pc_idx], color='blue', edgecolor='black') # uses the PC's to do a loadings bar-plot
         ax.axhline(0, color='black', linewidth=0.8)
         ax.set_title(f"PC{pc_idx + 1} Contributions  (EV: {pca.explained_variance_ratio_[pc_idx]:.2f})")
         ax.set_xlabel("Feature")

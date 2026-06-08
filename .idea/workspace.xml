@@ -6,8 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="added comments to basic files">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Main_Report.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Main_Report.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/helper_functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/helper_functions.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pca_and_clustering_code/PCA_proj_plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/pca_and_clustering_code/PCA_proj_plot.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -347,7 +345,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780909846636</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="changed PCA plots code and fixed accordingly">
+      <option name="closed" value="true" />
+      <created>1780917333777</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1780917333779</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -384,6 +390,7 @@
     <MESSAGE value="fix multi-pca" />
     <MESSAGE value="full iteration of NB" />
     <MESSAGE value="added comments to basic files" />
-    <option name="LAST_COMMIT_MESSAGE" value="added comments to basic files" />
+    <MESSAGE value="changed PCA plots code and fixed accordingly" />
+    <option name="LAST_COMMIT_MESSAGE" value="changed PCA plots code and fixed accordingly" />
   </component>
 </project>
