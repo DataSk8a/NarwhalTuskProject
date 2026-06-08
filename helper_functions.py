@@ -79,13 +79,18 @@ def interpolate(row):
     :param row: array-like 1D list of values
     :return:
     '''
-    n = len(np.nan_to_num(row, nan = 1))
+    n = len(row)
     x = np.arange(n)        # [0, 1, ..., n-1]
     mask = ~np.isnan(row)   # True if data is not NaN
     interp_vals = np.interp(x, x[mask], row[mask])
     return interp_vals
 
 def treat_nans(data):
+    '''
+    sets edge cases NaNs to zero, and interpolates NaNs within the sample
+    :param data: a 2D array of data
+    :return: the treated array, a mask which is true if a row is an edge row
+    '''
     data = np.array(data, dtype=float)
     result = data.copy()
 
@@ -97,7 +102,6 @@ def treat_nans(data):
             # if the sample edges are NaN's, we just set the NaN values to zero as this
             # indicates the row is the edge of the sample.
             result[row] = np.nan_to_num(data[row], nan=0)
-
     assert np.isnan(result).sum() == 0
     return result
 
