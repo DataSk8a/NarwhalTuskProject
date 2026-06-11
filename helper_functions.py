@@ -70,14 +70,14 @@ def load_data_as_one():
 
 
 
-#### Helpers to treat NaN's
+### Helpers to treat NaN's
 
 def interpolate(row):
     '''
     At each point, linearly interpolates between the nearest
     known non-NaN neighbours.
     :param row: array-like 1D list of values
-    :return:
+    :return: interpolated values where there were NaNs.
     '''
     n = len(row)
     x = np.arange(n)        # [0, 1, ..., n-1]
@@ -89,7 +89,7 @@ def treat_nans(data):
     '''
     sets edge cases NaNs to zero, and interpolates NaNs within the sample
     :param data: a 2D array of data
-    :return: the treated array, a mask which is true if a row is an edge row
+    :return: the treated array
     '''
     data = np.array(data, dtype=float)
     result = data.copy()

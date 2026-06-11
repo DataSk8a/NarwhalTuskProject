@@ -32,7 +32,7 @@ def PCA_projection_plot(data, parameters, idx_list):
     fig, axes = plt.subplots(nrows, ncols, figsize=(5 * ncols, 4 * nrows))
     axes = np.array(axes).reshape(-1)
 
-    #setup dictionary to save the PCA objects
+    # setup dictionary to save the PCA objects
     pca_objects = {}
 
     # run through every sample to do a PCA plot
@@ -43,7 +43,7 @@ def PCA_projection_plot(data, parameters, idx_list):
             # each parameter is treated for NaN values, and flattened
             dat = np.array(data[idx][param], dtype = float)
             col = treat_nans(dat).flatten()
-            # feature_arrays contains each feature in a row for later
+            # feature_arrays contains each feature in a row
             feature_arrays.append(col)
 
         # stack features column-wise to do PCA
@@ -61,7 +61,7 @@ def PCA_projection_plot(data, parameters, idx_list):
         X_pca = pca.fit_transform(X_scaled)
 
 
-        # this part of the code is all about plotting. We create 100 bins,
+        # this part of the code concerns the plotting. We create 100 bins,
         # so that we can check the axes and plot according to density, This gives a density plot
         # but runs way faster than a precise plot which calculates density for each point.
         h = axes[i].hist2d(
