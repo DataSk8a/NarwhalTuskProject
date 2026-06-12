@@ -31,15 +31,15 @@ def animate(frame):
     V, W, H = NMF_df(GROUP_scaled)
 
     H = np.asarray(H, dtype=float)
-    row_sums = H.sum(axis=1, keepdims=True)
-    row_sums[row_sums == 0] = 1.0
-    H_pct = 100.0 * H / row_sums
-    color_palette = ["#3BCEFF", "#5E72FF", "#0EE322", "#81FF42", "#E30ED4"]
-    label_color_map = {name: color_palette[i % len(color_palette)]
+    row_sums = H.sum(axis=1, keepdims=True) # sums each row corresponding to a component
+    row_sums[row_sums == 0] = 1.0           # avoid dividing by zero, removes load
+    H_pct = 100.0 * H / row_sums            # creates percentage loadings of features in components to sort by later
+    color_palette = ["#3BCEFF", "#5E72FF", "#0EE322", "#81FF42", "#E30ED4"] # unique colors for features
+    label_color_map = {name: color_palette[i % len(color_palette)]          # mapped to the names before rearranging
                        for i, name in enumerate(feature_names)}
 
     for c in range(n_components):
-        order = np.argsort(H_pct[c])[::-1]
+        order = np.argsort(H_pct[c])[::-1] # sorts the components, attempting to solve identifiability
         labels = [feature_names[i] for i in order]
         values = H_pct[c, order]
         bar_colors = [label_color_map[label] for label in labels]

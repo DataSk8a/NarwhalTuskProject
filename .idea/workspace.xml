@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="finalised PCA plots code and fixed accordingly">
+    <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="final comment fixes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/helper_functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/helper_functions.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pca_and_clustering_code/PCA_proj_plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/pca_and_clustering_code/PCA_proj_plot.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nmf_code/animation_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/animation_file.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -354,7 +353,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780917333779</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="final comment fixes">
+      <option name="closed" value="true" />
+      <created>1781163825348</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1781163825348</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -392,6 +399,7 @@
     <MESSAGE value="full iteration of NB" />
     <MESSAGE value="added comments to basic files" />
     <MESSAGE value="changed PCA plots code and fixed accordingly" />
-    <option name="LAST_COMMIT_MESSAGE" value="changed PCA plots code and fixed accordingly" />
+    <MESSAGE value="final comment fixes" />
+    <option name="LAST_COMMIT_MESSAGE" value="final comment fixes" />
   </component>
 </project>
