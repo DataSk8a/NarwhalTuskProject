@@ -6,24 +6,16 @@
   <component name="ChangeListManager">
     <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="full iteration of NB">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Clusters.py" beforeDir="false" afterPath="$PROJECT_DIR$/pca_and_clustering_code/Clusters.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/H_throughout.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/H_throughout.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Heterogeneous biomineralization of tusk.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/project_background_information/Heterogeneous biomineralization of tusk.pdf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Main_Report.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Main_Report.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NMF_helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/NMF_helpers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PCA_proj_plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/pca_and_clustering_code/PCA_proj_plot.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/animation_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/animation_file.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/manuscript_ARodriguez-Palomo_2025_NatCommun_R2.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/project_background_information/manuscript_ARodriguez-Palomo_2025_NatCommun_R2.pdf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nmfAcrossSamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/nmfAcrossSamples.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nmfFlow.py" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/nmfFlow.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nmfTobias.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/nmfTobias.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testPlots_Tobias.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/pca_and_clustering_code/testPlots_Tobias.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tusk_snippets.png" beforeDir="false" afterPath="$PROJECT_DIR$/project_background_information/tusk_snippets.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pca_and_clustering_code/Clusters.py" beforeDir="false" afterPath="$PROJECT_DIR$/pca_and_clustering_code/Clusters.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="11459" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -63,7 +55,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/DataSk8a/ParaNarwhalTuskProject.git&quot;,
-    &quot;accountId&quot;: &quot;eb361064-5093-415b-afb5-b6cc2fa1aad8&quot;
+    &quot;accountId&quot;: &quot;631320b7-d226-4a60-b39d-7c154642e990&quot;
   },
   &quot;recentNewPullRequestHead&quot;: {
     &quot;server&quot;: {
@@ -76,6 +68,10 @@
     &quot;repository&quot;: &quot;ParaNarwhalTuskProject&quot;
   }
 }</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -84,25 +80,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.NMF.executor&quot;: &quot;Run&quot;,
-    &quot;Python.PCA_test.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ScZkCorrelation.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Time_series.executor&quot;: &quot;Run&quot;,
-    &quot;Python.animation_file.executor&quot;: &quot;Run&quot;,
-    &quot;Python.plotsnippet.executor&quot;: &quot;Run&quot;,
-    &quot;Python.starter_tusk.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;report__branch&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/ParaNarwhalTuskProject&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Clusters.executor": "Run",
+    "Python.NMF.executor": "Run",
+    "Python.PCA_test.executor": "Run",
+    "Python.ScZkCorrelation.executor": "Run",
+    "Python.Time_series.executor": "Run",
+    "Python.animation_file.executor": "Run",
+    "Python.plotsnippet.executor": "Run",
+    "Python.starter_tusk.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "cluster",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/ParaNarwhalTuskProject",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\ParaNarwhalTuskProject\project_background_information" />
@@ -113,7 +111,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-07523f343e4f-968fe969f28a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.28539.27" />
+        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
       </set>
     </attachedChunks>
   </component>
