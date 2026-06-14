@@ -188,7 +188,6 @@ def print_nmf_summary(results):
     print(f"relative_error    : {results['relative_reconstruction_error']:.2%}")
     print(f"iterations        : {results['n_iter']}")
 
-    print("\nComponent loadings")
     for component_idx, component_values in enumerate(results["H"]):
         print(f"\nComponent {component_idx}")
         for feature_name, value in zip(results["feature_list"], component_values):
