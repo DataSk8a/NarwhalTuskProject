@@ -1,120 +1,30 @@
-from helper_functions import *
+'''
+This file contains plotting functions for the PCA part of the project.
+Interesting groups of data to use:
+a_Å, ACS_parallel_c_nm, ACS_perpendicular_c_nm, c_Å, Ca_K,
+scale, Sr_K, texture, (volume_Å^3), Zn_K, dentin_mask, cementum_mask
+
+choose from sample indexes:
+1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18
+'''
+
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 from matplotlib.colors import LogNorm
-
-# data_conc = load_data_as_one()
-# data = load_data()
-def NaNs_to_mean(X):
-    '''
-
-    :param index: index of the sample
-    :param parameter_of_interest: the parameter of interest as a string
-    :return: the data set where nans are substituted by the mean
-    '''
-
-    # Replace NaNs with means
-    col_mean = np.nanmean(X, axis=0)
-
-    idxs = np.where(np.isnan(X))
-    X[idxs] = np.take(col_mean, idxs[1])
-
-    return X
-
-def PCA_full(n_samples = 12):
-
-    pca = PCA(n_components=5)
-
-    key = "Sr_K"
-    for i in range(len(data_conc)):
-        X = NaNs_to_mean(np.array(data_conc[key][i]))
-        pca.fit(X)
-        plt.scatter(X)
-        plt.show()
+from helper_functions import treat_nans
 
 
-def PCA_projection_plot(data, parameter_of_interest_1, parameter_of_interest_2, idx_list, cmap = "viridis"):
-    '''
-    :param parameter_of_interest_1: string containing param1
-    :param parameter_of_interest_2: string containing param2
-    :param idx_list: the indexes of the samples to plot
-    :return: prints a PCA_projection plot and prints explained variance ratio
-    '''
-    n_samples = len(idx_list)
 
-    # setting up the plot
-    ncols = min(3, n_samples)
-    nrows = int(np.ceil(n_samples / ncols))
-
-    fig, axes = plt.subplots(nrows, ncols, figsize=(5 * ncols, 4 * nrows))
-    axes = np.array(axes).reshape(-1)  # flatten in case of single row/column
-
-    for i, idx in enumerate(idx_list):
-        X1 = data[idx][parameter_of_interest_1]
-        X2 = data[idx][parameter_of_interest_2]
-        X1 = NaNs_to_mean(X1)
-        X2 = NaNs_to_mean(X2)
-
-        flat1 = X1.flatten()
-        flat2 = X2.flatten()
-
-        X = np.column_stack((flat1, flat2))
-
-        scaler = StandardScaler()
-        X_scaled = scaler.fit_transform(X)
-
-        pca = PCA(n_components=2)
-        X_pca = pca.fit_transform(X_scaled)
-
-        # this part is for the density coloring
-        h = axes[i].hist2d(
-            X_pca[:, 0], X_pca[:, 1],
-            bins=100,
-            cmap='viridis',
-            norm=LogNorm()  # log scale handles sparse vs dense regions better
-        )
-        plt.colorbar(h[3], ax=axes[i], label='Point count')
-
-        axes[i].set_title(
-            f"Sample {idx}: {parameter_of_interest_1} and {parameter_of_interest_2}\nExplainedVarianceRatio: "
-            f"{pca.explained_variance_ratio_[0]:.2f}, {pca.explained_variance_ratio_[1]:.2f}")
-        axes[i].set_xlabel("PC1")
-        axes[i].set_ylabel("PC2")
-
-    # hide unused plots
-    for j in range(len(idx_list), len(axes)):
-        axes[j].axis('off')
-
-    plt.tight_layout()
-    plt.show()
-
-def scree_plot(data, parameters, idx):
-    feature_arrays = [NaNs_to_mean(np.array(data[idx][p])).flatten() for p in parameters]
-    X = np.column_stack(feature_arrays)
-    X_scaled = StandardScaler().fit_transform(X)
-
-    pca = PCA(n_components=len(parameters))
-    pca.fit(X_scaled)
-
-    plt.figure(figsize=(6, 4))
-    plt.plot(range(1, len(parameters) + 1),
-             np.cumsum(pca.explained_variance_ratio_), marker='o')
-    plt.axhline(0.9, color='red', linestyle='--', label='90% threshold')
-    plt.xlabel("Number of Components")
-    plt.ylabel("Cumulative Explained Variance")
-    plt.title(f"Scree Plot — Sample {idx}")
-    plt.legend()
-    plt.tight_layout()
-    plt.show()
-
-def PCA_projection_plot_multi(data, parameters, idx_list):
+def PCA_projection_plot(data, parameters, idx_list):
     '''
     :param data: data dictionary
     :param parameters: list of feature names as such: ["Sr_K", "scale", "Ca_K"]
     :param idx_list: indexes of samples as given by sample_numbers
+    :return: pca_objects as a dictionary indexed by sample
     '''
+    ### setup the plot
     n_samples = len(idx_list)
     ncols = min(3, n_samples)
     nrows = int(np.ceil(n_samples / ncols))
@@ -122,14 +32,27 @@ def PCA_projection_plot_multi(data, parameters, idx_list):
     fig, axes = plt.subplots(nrows, ncols, figsize=(5 * ncols, 4 * nrows))
     axes = np.array(axes).reshape(-1)
 
+    # setup dictionary to save the PCA objects
+    pca_objects = {}
+
+    # run through every sample to do a PCA plot
     for i, idx in enumerate(idx_list):
 
         feature_arrays = []
         for param in parameters:
-            col = NaNs_to_mean(np.array(data[idx][param])).flatten()
+            # each parameter is treated for NaN values, and flattened
+            dat = np.array(data[idx][param], dtype = float)
+            col = treat_nans(dat).flatten()
+            # feature_arrays contains each feature in a row
             feature_arrays.append(col)
 
+        # stack features column-wise to do PCA
         X = np.column_stack(feature_arrays)
+
+        zero_mask = (X == 0).all(axis = 1)
+        for col_idx in range(X.shape[1]):
+            col_median = np.median(X[~zero_mask, col_idx])  # median of non-zero pixels only
+            X[zero_mask, col_idx] = col_median
 
         scaler = StandardScaler()
         X_scaled = scaler.fit_transform(X)
@@ -137,6 +60,10 @@ def PCA_projection_plot_multi(data, parameters, idx_list):
         pca = PCA(n_components=2)
         X_pca = pca.fit_transform(X_scaled)
 
+
+        # this part of the code concerns the plotting. We create 100 bins,
+        # so that we can check the axes and plot according to density, This gives a density plot
+        # but runs way faster than a precise plot which calculates density for each point.
         h = axes[i].hist2d(
             X_pca[:, 0], X_pca[:, 1],
             bins=100,
@@ -150,20 +77,30 @@ def PCA_projection_plot_multi(data, parameters, idx_list):
         )
         axes[i].set_xlabel("PC1")
         axes[i].set_ylabel("PC2")
+        # save the pca components so we can save them for later
+        pca_objects[idx] = pca
 
     for j in range(len(idx_list), len(axes)):
         axes[j].axis('off')
 
     plt.tight_layout()
     plt.show()
+    return pca_objects
 
 
 def plot_contributions(pca, parameters):
+    '''
+    Plots the contributions/loadings of each feature in the first two principal components.
+    :param pca: the returned value from PCA_projection_plot
+    :param parameters: the same list of parameters as from PCA_projection_plot
+    :return: None, plots a contribution graph of the parameters.
+    '''
     loadings = pca.components_  # shape: (n_components, n_features)
 
     fig, axes = plt.subplots(1, 2, figsize=(12, 4))
-    for pc_idx, ax in enumerate(axes):
-        ax.bar(parameters, loadings[pc_idx], color='blue', edgecolor='black')
+    for pc_idx, ax in enumerate(axes): # pc_idx goes from 1->2 since we are interested in PC1, PC2
+        # bar plot with all parameters and the loadings from each component
+        ax.bar(parameters, loadings[pc_idx], color='blue', edgecolor='black') # uses the PC's to do a loadings bar-plot
         ax.axhline(0, color='black', linewidth=0.8)
         ax.set_title(f"PC{pc_idx + 1} Contributions  (EV: {pca.explained_variance_ratio_[pc_idx]:.2f})")
         ax.set_xlabel("Feature")
@@ -172,9 +109,4 @@ def plot_contributions(pca, parameters):
 
     plt.tight_layout()
     plt.show()
-# choose from README:
-# a_Å, ACS_parallel_c_nm, ACS_perpendicular_c_nm, c_Å, Ca_K,
-# scale, Sr_K, texture, (volume_Å^3), Zn_K, dentin_mask, cementum_mask
 
-# choose from index:
-# 1, 2, 4, 5, 7, 9, 11, 13, 14, 15, 16, 18
