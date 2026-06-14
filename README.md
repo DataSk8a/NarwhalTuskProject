@@ -1,7 +1,7 @@
 # Data Project: Heterogeneous Biomineralization of Bone in Narwhal Tusk
 This Data Project is a collaboration between the Department of Mathematics and Department of Chemistry of Aarhus University.
 
-Introducing our team : Gaby, Marie, and Tobias BP 
+Introducing our team: Gaby, Marie, and Tobias BP 
 
 We did the project together with the supervision from Henrik Birkedal and Peter Alling Strange Vibe.
 
