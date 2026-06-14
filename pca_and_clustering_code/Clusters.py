@@ -5,7 +5,7 @@ from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 
 def PCA_cluster_srk_scale_znk(idx, data):
-   '''PCA and K-Means clustering function for strontium, scale, and zinc'''
+    '''PCA and K-Means clustering function for strontium, scale, and zinc'''
     idx = idx
 
     x1 = data[idx]["Sr_K"]
@@ -32,7 +32,7 @@ def PCA_cluster_srk_scale_znk(idx, data):
 
     distance = x_centered*dx + y_centered*dy
     distance = distance - np.nanmin(distance)
-   '''shift distances'''
+    '''shift distances'''
 
     X = np.column_stack((
         x1.flatten(),
