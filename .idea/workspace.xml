@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e800497d-e64f-4b41-8e34-a5a08b0d6359" name="Changes" comment="comment fixes in animation">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nmf_code/H_throughout.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/H_throughout.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nmf_code/H_throughout.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/nmf_code/component_feature_progression_plot.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -361,7 +360,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781163825348</updated>
     </task>
-    <option name="localTasksCounter" value="32" />
+    <task id="LOCAL-00032" summary="comment fixes in animation">
+      <option name="closed" value="true" />
+      <created>1781457961483</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1781457961483</updated>
+    </task>
+    <option name="localTasksCounter" value="33" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -400,6 +407,7 @@
     <MESSAGE value="added comments to basic files" />
     <MESSAGE value="changed PCA plots code and fixed accordingly" />
     <MESSAGE value="final comment fixes" />
-    <option name="LAST_COMMIT_MESSAGE" value="final comment fixes" />
+    <MESSAGE value="comment fixes in animation" />
+    <option name="LAST_COMMIT_MESSAGE" value="comment fixes in animation" />
   </component>
 </project>
