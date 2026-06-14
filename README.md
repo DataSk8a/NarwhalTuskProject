@@ -6,7 +6,7 @@ Introducing our team: Gaby, Marie, and Tobias BP
 We did the project together with the supervision from Henrik Birkedal and Peter Alling Strange Vibe.
 
 ## Contents of this repository
-This repository contains all the files from our work this semester in python script and/or in jupyter notebook.
+This repository contains all the files from our work this semester in python script and jupyter notebook.
 
 ## Explanations of variables used in this project
 #### Dentin and Cementum structuring
