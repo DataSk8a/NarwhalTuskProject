@@ -3,7 +3,10 @@ from sklearn.decomposition import NMF
 import matplotlib.pyplot as plt
 
 def concatenate_matrices(X):
-    """Flatten and stack any number of equally sized feature matrices."""
+    """
+    Flatten and stack any number of equally sized feature matrices.
+    Ends up returning (pixels x features) size matrix
+    """
     if not X:
         raise ValueError("At least one feature matrix is required.")
     return np.column_stack([np.asarray(feature).ravel() for feature in X])
@@ -11,10 +14,14 @@ def concatenate_matrices(X):
 def NMF_new(optimal_rank, df):
     model = NMF(n_components=optimal_rank, init="nndsvda")
     model.fit(df)
+
+    # df shape: (n_samples, n_features)
     W = model.fit_transform(df)  # Feature matrix
+    # W shape: (n_samples, optimal_rank)
+
     for component in model.components_:
         print(component)
-        # Coefficient matrix
+        # model.components_ shape: (optimal_rank, n_features)
 
 
 def explain_h_components(H, feature_names, title="NMF H Interpretation"):
@@ -23,6 +30,8 @@ def explain_h_components(H, feature_names, title="NMF H Interpretation"):
     H shape: (n_components, n_features)
     """
     H = np.asarray(H, dtype=float)
+
+    # H is expected to have shape (n_components, n_features).
     if H.ndim != 2:
         raise ValueError("H must be a 2D array with shape (n_components, n_features).")
     if len(feature_names) != H.shape[1]:
